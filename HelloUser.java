@@ -7,6 +7,6 @@ public class HelloUser {
         System.out.print("Masukkan nama Anda: ");
         String nama = input.nextLine();
 
-        System.out.println("Hello, " + nama + "!");
+        System.out.println("Hai, " + nama + "!");
     }
 }
